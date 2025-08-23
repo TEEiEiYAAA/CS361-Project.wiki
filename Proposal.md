@@ -1,6 +1,7 @@
-## ระบบเก็บเครดิตกิจกรรม/ทักษะนักศึกษา
+## <div align="center">ระบบเก็บเครดิตกิจกรรม/ทักษะนักศึกษา</div>
 
-### รายชื่อสมาชิก
+### <div align="center">รายชื่อสมาชิก</div>
+<div align="center">
 <table border="1" cellpadding="8" cellspacing="1" width="100%">
   <thead>
     <tr>
@@ -42,7 +43,7 @@
     </tr>
   </tbody>
 </table>
-
+</div>
 
 ***
 
@@ -87,8 +88,8 @@
 
 ***
 
-### Initial Architecture Diagram :
-![aws](https://github.com/user-attachments/assets/a72be515-a4ea-4de3-ae32-65c11371bc0d)
+### <div align="center">Initial Architecture Diagram :
+![aws](https://github.com/user-attachments/assets/a72be515-a4ea-4de3-ae32-65c11371bc0d)</div>
 
 ***
 
