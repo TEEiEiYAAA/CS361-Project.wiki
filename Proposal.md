@@ -127,6 +127,7 @@ Sustainability
 ### Development/Improvement Plan :
 Checkpoint #1:
 > * สรุปได้ว่าจะปรับปรุงหรือเพิ่มเติมฟีเจอร์ของระบบไปในทิศทางไหนและมีอะไรบ้างคร่าว ๆ (อาจยังมีเปลี่ยนแปลง)
+> * 
 Checkpoint #2:
 > * 
 > * 
