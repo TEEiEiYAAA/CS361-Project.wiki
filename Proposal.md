@@ -96,6 +96,24 @@
 ***
 
 ### Well-Architected Analysis :
+Operational Excellence
+> * 
+> * 
+Security
+> * 
+> * 
+Reliability
+> * 
+> * 
+Performance Efficiency
+> * 
+> * 
+Cost Optimization
+> * 
+> * 
+Sustainability
+> * 
+> * 
 
 ***
 
