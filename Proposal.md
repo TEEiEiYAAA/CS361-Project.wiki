@@ -66,4 +66,24 @@
 
 ### Objectives :
 
-###
+***
+
+### Initial Architecture Diagram :
+
+***
+
+### Assumption & Constraints :
+
+***
+
+### Well-Architected Analysis :
+
+***
+
+### Development/Improvement Plan :
+
+***
+
+### Success Criteria :
+
+***
