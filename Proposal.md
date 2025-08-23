@@ -1,7 +1,6 @@
 ## ระบบเก็บเครดิตกิจกรรม/ทักษะนักศึกษา
 
 ### รายชื่อสมาชิก
-<div align="center">
 <table border="1" cellpadding="8" cellspacing="1" width="100%">
   <thead>
     <tr>
@@ -43,7 +42,6 @@
     </tr>
   </tbody>
 </table>
-</div>
 
 ***
 
