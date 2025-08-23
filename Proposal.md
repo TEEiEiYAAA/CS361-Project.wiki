@@ -88,6 +88,7 @@
 ***
 
 ### Initial Architecture Diagram :
+![aws](https://github.com/user-attachments/assets/a72be515-a4ea-4de3-ae32-65c11371bc0d)
 
 ***
 
