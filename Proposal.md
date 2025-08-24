@@ -109,6 +109,8 @@ Operational Excellence
 Security
 > * 
 > * 
+ข้อดี:
+ข้อเสีย:
 Reliability
 > * 
 > * 
