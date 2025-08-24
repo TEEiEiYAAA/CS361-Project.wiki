@@ -111,10 +111,14 @@ Operational Excellence
 > * 
 > * 
 Security
-> * 
-> * 
+> * S3 เปิด public access เฉพาะไฟล์ static ที่จำเป็น และใช้ CORS policy เพื่อให้เฉพาะ frontend ของเราเรียก API ได้
+> * DynamoDB ไม่เปิดให้ผู้ใช้เข้าถึงโดยตรง Lambda จะเป็นตัวกลางที่ควบคุมการเข้าถึง และมี IAM Role ที่กำหนด permission อย่างจำกัด
+> * Lambda ควรใช้หลัก Least Privilege ให้แต่ละฟังก์ชันเข้าถึงเฉพาะ service ที่จำเป็นเท่านั้น เช่น ฟังก์ชันส่งอีเมลไม่ควรเข้าถึง DynamoDB ได้
+> * API Gateway สามารถเสริมความปลอดภัยด้วย API Key, Usage Plans, หรือใช้ AWS Cognito สำหรับการยืนยันตัวตนและ authorization
 > ข้อดี:
+> * 
 > ข้อเสีย:
+> *
 Reliability
 > * 
 > * 
