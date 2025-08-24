@@ -139,11 +139,33 @@ Security
 > * การเปิด CORS กว้างเกินไปอาจทำให้โดน Cross-Origin API Abuse
 
 Reliability
-> * 
-> * 
+> * เป้าหมายของเสานี้ คือให้ระบบสามารถดำเนินงานได้ต่อเนื่องและสามารถฟื้นตัวจากความล้มเหลวได้อย่างรวดเร็ว
+> * S3 มี durability สูงถึง 99.999999999% และ replicated ข้อมูลข้าม Availability Zones
+> * Lambda มี built-in retry mechanism และรองรับ Dead Letter Queue (DLQ) ทำให้สามารถเก็บข้อมูลที่ล้มเหลวไปวิเคราะห์ต่อได้
+> * API Gateway แยกจาก Lambda ช่วยให้สามารถจัดการ API version และ fallback ได้ง่าย
+> * SNS ช่วยแจ้งเตือนปัญหาไปยังผู้เกี่ยวข้องทันทีผ่าน email หรือ SMS
+> * CloudWatch Alarm ตั้งเตือนอัตโนมัติเมื่อระบบเริ่มมีปัญหา เช่น Lambda timeout หรือ error rate สูงผิดปกติ
+
+> ข้อดี:
+> * ระบบไม่มีจุด single point of failure
+> * การ scale ทำแบบอัตโนมัติทุกจุด
+> * หากเกิด failure ส่วนหนึ่ง เช่น Lambda ล่ม แต่ S3 และ API Gateway ยังคงทำงานต่อได้
+
+> ข้อเสีย:
+> * หาก Lambda function ใช้เวลานานเกิน (timeout) โดยไม่มี fallback อาจทำให้เกิดข้อมูลสูญหาย
+> * ไม่มีระบบ queue ตรงกลาง เช่น SQS อาจทำให้โหลดกระจุกช่วง peak หาก Lambda ตอบสนองไม่ทัน
+
 Performance Efficiency
 > * 
 > * 
+
+> ข้อดี:
+>*
+
+> ข้อเสีย:
+> * 
+
+
 Cost Optimization
 > * เป้าหมายของเสานี้ คือการใช้บริการให้คุ้มค่าโดยจ่ายเฉพาะที่ใช้
 > * S3 มีค่าใช้จ่ายต่ำ และสามารถเลือกระดับ storage ที่เหมาะสม เช่น Intelligent-Tiering หรือ Glacier
