@@ -115,10 +115,17 @@ Security
 > * DynamoDB ไม่เปิดให้ผู้ใช้เข้าถึงโดยตรง Lambda จะเป็นตัวกลางที่ควบคุมการเข้าถึง และมี IAM Role ที่กำหนด permission อย่างจำกัด
 > * Lambda ควรใช้หลัก Least Privilege ให้แต่ละฟังก์ชันเข้าถึงเฉพาะ service ที่จำเป็นเท่านั้น เช่น ฟังก์ชันส่งอีเมลไม่ควรเข้าถึง DynamoDB ได้
 > * API Gateway สามารถเสริมความปลอดภัยด้วย API Key, Usage Plans, หรือใช้ AWS Cognito สำหรับการยืนยันตัวตนและ authorization
+> * CloudWatch และ SNS มีการเข้ารหัสและควบคุมการเข้าถึงผ่าน IAM policies
+
 > ข้อดี:
-> * 
+> * ระบบมีจุดควบคุมหลายชั้นทั้งฝั่ง client และ backend
+> * สามารถใช้ AWS Identity Services เสริมการควบคุมการเข้าถึงได้
+
 > ข้อเสีย:
-> *
+> * หากกำหนด IAM ไม่ดี เช่น Over-permission อาจเปิดช่องให้เกิดความเสียหาย
+> * S3 ที่เปิด public โดยไม่ตั้งใจเป็นจุดอ่อนความปลอดภัยสำคัญ
+> * การเปิด CORS กว้างเกินไปอาจทำให้โดน Cross-Origin API Abuse
+
 Reliability
 > * 
 > * 
