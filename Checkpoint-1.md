@@ -59,4 +59,4 @@ R – Result (ผลลัพธ์)
 
 
 Well-Architected pillars
-
+> * Reliability ระบบมีความปลอดภัยมากขึ้น เนื่องจากสามารถ login โดยใช้รหัสเดียวกับ server ของธรรมศาสตร์
