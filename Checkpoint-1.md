@@ -44,7 +44,7 @@
 ***
 
 ### Architecture Diagram :
-
+![Checkpoint 1](https://github.com/user-attachments/assets/cb02b1b1-64f3-4ef8-807b-0489f0df44b1)
 
 
 ***
