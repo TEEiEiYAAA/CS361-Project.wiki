@@ -44,8 +44,11 @@
 ***
 
 ### Architecture Diagram :
-* Security ระบบมีความปลอดภัยมากขึ้น เนื่องจากสามารถ login โดยใช้รหัสเดียวกับ server ของธรรมศาสตร์
+* Security ระบบมีความปลอดภัยมากขึ้น เนื่องจากสามารถ login โดยใช้รหัสเดียวกับ server ของธรรมศาสตร์ และมีการใช้ IAM เข้ามาควบคุมการเข้าถึงใน Lambda
 * Cost Optimization ระบบมีการใช้ Amazon S3 ซึ่งถือหนึ่งในบริการเป็น serverless ที่จะช่วยให้ประหยัดค่าใช้จ่ายในด้าน storage
+* Operational Excellence ใช้ Lambda เข้ามาลดภาระ DevOps และใช้ API Gateway ในการจัดการ request อัตโนมัติ
+* Performance Efficiency ใช้  S3 เก็บไฟล์ได้เร็วและขยายได้
+* Sustainability มีการใช้ Lambda และ S3 ซึ่งเป็น  serverless ช่วยลด carbon footprint
 
 
 ***
