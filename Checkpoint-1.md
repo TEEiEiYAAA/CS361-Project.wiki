@@ -53,6 +53,9 @@ A – Action (การลงมือทำ)
 > * ทดลองแก้ไข(เพิ่ม-ลบ) กิจกรรมผ่านหน้าเว็บแทนการ manual ลง DynamoDB
 
 R – Result (ผลลัพธ์)
+> * ระบบสามารถ Login ด้วยรหัส TU ได้ 
+> * แก้ไข Design Prototype เสร็จตรงตามที่ต้องการ
+> * ได้วิธีพร้อมใช้สำหรับการ Integration Google Calendar เข้ากับระบบ
 
 
 Well-Architected pillars
