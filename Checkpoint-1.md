@@ -44,6 +44,8 @@
 ***
 
 ### Architecture Diagram :
+* Security ระบบมีความปลอดภัยมากขึ้น เนื่องจากสามารถ login โดยใช้รหัสเดียวกับ server ของธรรมศาสตร์
+* Cost Optimization ระบบมีการใช้ Amazon S3 ซึ่งถือหนึ่งในบริการเป็น serverless ที่จะช่วยให้ประหยัดค่าใช้จ่ายในด้าน storage
 
 
 ***
