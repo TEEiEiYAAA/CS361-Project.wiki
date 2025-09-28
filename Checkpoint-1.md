@@ -107,3 +107,7 @@ Well-Architected pillars
 > * Operational Excellence ใช้ Lambda เข้ามาลดภาระ DevOps และใช้ API Gateway ในการจัดการ request อัตโนมัติ
 > * Performance Efficiency ใช้  S3 เก็บไฟล์ได้เร็วและขยายได้
 > * Sustainability มีการใช้ Lambda และ S3 ซึ่งเป็น  serverless ช่วยลด carbon footprint
+
+<img width="2241" height="500" alt="image" src="https://github.com/user-attachments/assets/d22ddddd-1dae-4de0-a941-e81167629458" />
+<img width="2241" height="500" alt="image" src="https://github.com/user-attachments/assets/a71ae952-2d75-4438-973b-4ac84549b06b" />
+
