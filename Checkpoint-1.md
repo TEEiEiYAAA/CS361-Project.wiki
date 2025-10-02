@@ -110,6 +110,6 @@ Well-Architected pillars
 > * Performance Efficiency ใช้  S3 เก็บไฟล์ได้เร็วและขยายได้
 > * Sustainability มีการใช้ Lambda และ S3 ซึ่งเป็น  serverless ช่วยลด carbon footprint
 
-<img width="2244" height="510" alt="image" src="https://github.com/user-attachments/assets/fc51e8cf-7d00-464b-ac7f-b5e2e6b501ff" />
-<img width="2244" height="510" alt="image" src="https://github.com/user-attachments/assets/6ee01b63-4137-4550-be45-bc51c73a2044" />
+<img width="2244" height="700" alt="image" src="https://github.com/user-attachments/assets/488b338c-ee4f-4656-8edc-7201e94cf249" />
+<img width="2244" height="510" alt="image" src="https://github.com/user-attachments/assets/c95b543d-53ea-4ad7-b4e4-39aa313e90c2" />
 
