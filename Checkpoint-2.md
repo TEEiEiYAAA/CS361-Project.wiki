@@ -44,7 +44,6 @@
 ***
 
 ### Architecture Diagram :
-![Checkpoint 1 (1)](https://github.com/user-attachments/assets/f6e7b451-8524-45c6-882c-2e22a21cf553)
 
 
 ***
@@ -110,6 +109,4 @@ Well-Architected pillars
 > * Performance Efficiency ใช้  S3 เก็บไฟล์ได้เร็วและขยายได้
 > * Sustainability มีการใช้ Lambda และ S3 ซึ่งเป็น  serverless ช่วยลด carbon footprint
 
-<img width="2244" height="700" alt="image" src="https://github.com/user-attachments/assets/488b338c-ee4f-4656-8edc-7201e94cf249" />
-<img width="2244" height="510" alt="image" src="https://github.com/user-attachments/assets/c95b543d-53ea-4ad7-b4e4-39aa313e90c2" />
 
