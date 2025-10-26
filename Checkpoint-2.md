@@ -119,4 +119,4 @@ Well-Architected pillars
 > * Sustainability มีการใช้ Lambda และ S3 ซึ่งเป็น  serverless ช่วยลด carbon footprint
 
 
-<img width="1000" height="500" alt="image" src="https://github.com/user-attachments/assets/3e44fceb-00a9-44f4-b422-f7af78f40101" />
+<img width="1000" height="500" alt="image" src="https://github.com/user-attachments/assets/ea3d2ebd-731f-458a-ba12-73e831e4d06a" />
