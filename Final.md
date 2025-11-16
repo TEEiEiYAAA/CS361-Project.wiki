@@ -106,6 +106,17 @@ Teerat Srisukho (6609650442)
 > * ได้เรียนรู้การใช้ GET Method
 > * การทำงานเป็นทีมได้รู้ว่าเวลาพูดหรือเสนออะไรควรต้องมีการจดไว้เพื่อให้ทุกคนสามารถเข้าใจได้ตรงกันมากยิ่งขึ้น
 
+_Parin Jiramahapokee_ (6609650475)
+> 
+> 🧩 Technical
+> * Cloud Data Architecture: เรียนรู้วิธีการออกแบบการเก็บข้อมูลแบบผสมผสาน (Hybrid Storage) โดยใช้ S3 เก็บ Static Content (โจทย์ข้อสอบ/โครงสร้างหลักสูตร) และใช้ DynamoDB เก็บ Dynamic Data (ผลการสอบ/สถานะผู้ใช้) เพื่อลดภาระ Database
+> * AWS Integration & Debugging: เข้าใจการทำงานของ API Gateway อย่างลึกซึ้ง โดยเฉพาะการตั้งค่า CORS Policy และ Lambda Proxy Integration เพื่อแก้ปัญหาการส่งข้อมูลระหว่าง Frontend และ Backend
+> * Frontend-Backend Logic: เรียนรู้การจัดการ Business Logic ฝั่ง Client-side (การตรวจคำตอบ/คำนวณคะแนน) เทียบกับ Server-side และเทคนิค Data Merging ใน JavaScript เพื่อรวมข้อมูลจากหลายแหล่ง (S3 + API) มาแสดงผลในหน้าเดียว
+> * State Management: เข้าใจเรื่องการจัดการ Session และ LocalStorage เพื่อแก้ปัญหา Login Loop และการส่งต่อข้อมูลระหว่างหน้าเว็บ
+> 
+> 🤝 Teamwork
+> * Data Contract Agreement: ได้เรียนรู้ว่าการตกลงรูปแบบข้อมูล (JSON Schema) และชื่อตัวแปร (Naming Convention) กับทีม Backend ให้ตรงกันตั้งแต่แรกสำคัญมาก เพื่อลดปัญหา Integration Error ภายหลัง
+> * Troubleshooting Together: เมื่อเจอปัญหาทางเทคนิค (เช่น API ยิงไม่เข้า) การแชร์หน้าจอเพื่อช่วยกัน Debug ระหว่าง Dev ฝั่ง Frontend และ Backend ช่วยให้แก้ปัญหาได้เร็วกว่าทำคนเดียว
 ***
 
 ### Impact & Next Steps: ระบบนี้สามารถต่อยอดอย่างไร
