@@ -49,16 +49,18 @@ AchieveHub 2.0 เป็นระบบเว็บไซต์สำหรั�
 
 ### Lessons Learned: อะไรที่ได้เรียนรู้ทางเทคนิคและการทํางานเป็นทีมของแต่ละคน
 > _Kanokporn Phanpunya_ (เขียนไงไม่รู้เขียนไปก่อนสบายใจดี)
->
-> **(Technical) การจัดการไฟล์และ Library ที่ต้องใช้ Native Dependencies** 
-> * พบปัญหา Pillow / fpdf2 ใช้ไม่ได้บน Lambda เพราะต้องการ native library
-> * เรียนรู้วิธีแก้โดยการใช้ EC2 เพื่อสร้าง build environment ให้เหมือน Lambda Runtime
-> * ทำให้เข้าใจความแตกต่างระหว่าง OS development machine vs Lambda execution environment
->
-> **(Tachnical) การทำ PDF Certificate Generation เพื่อรองรับภาษาไทย**
-> * ฝึกใช้งาน fpdf2 และจัดการฟอนต์ 
-> * เรียนรู้การจัดการไฟล์ภาพพื้นหลัง, การใส่ Unicode, และการส่งไฟล์เก็บบน S3
 > 
+> 🧩 Technical
+> * เรียนรู้การเลือกใช้ API Gateway + Lambda + DynamoDB ให้เหมาะกับงานที่เป็น Serverless
+> * การจัดการไฟล์และ Library ที่ต้องใช้ Native Dependencies เนื่องจากพบปัญหา Pillow / fpdf2 ใช้ไม่ได้บน Lambda เพราะต้องการ native library
+> * เรียนรู้วิธีแก้โดยการใช้ EC2 เพื่อสร้าง build environment ให้เหมือน Lambda Runtime ทำให้เข้าใจความแตกต่างระหว่าง OS development machine vs Lambda execution environment
+> * การทำ PDF Certificate Generation เพื่อรองรับภาษาไทย ทำให้ฝึกใช้งาน fpdf2 และจัดการฟอนต์ 
+> * 
+> 
+> 🤝 Teamwork
+> 
+> 
+
 _Chonrathan Sinlapachan_ (6609650269)
 > 
 > 🧩 Technical
