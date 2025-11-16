@@ -1,6 +1,7 @@
 ## AchieveHub 2.0
 
 ### สรุป Architecture ฟังก์ชันและขั้นตอนการทํางาน ของระบบ พร้อมไดอะแกรม
+![Checkpoint 1 (1)](https://github.com/user-attachments/assets/f6e7b451-8524-45c6-882c-2e22a21cf553)
 
 ### บทวิเคราะห์ตาม Well Architected Framework ซึ่งมีความชัดเจน เจาะจง มีหลักฐานรองรับในการวิเคราะห์
 
