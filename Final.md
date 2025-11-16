@@ -1,15 +1,33 @@
 ## AchieveHub 2.0
 
-### สรุป Architecture ฟังก์ชันและขั้นตอนการทํางาน ของระบบ พร้อมไดอะแกรม
-![Checkpoint 1 (1)](https://github.com/user-attachments/assets/f6e7b451-8524-45c6-882c-2e22a21cf553)
+## สรุป Architecture ฟังก์ชันและขั้นตอนการทํางาน ของระบบ พร้อมไดอะแกรม
+### ภาพรวมสถาปัตยกรรมของระบบ (System Architecture Overview)
+> ![Checkpoint 1 (1)](https://github.com/user-attachments/assets/f6e7b451-8524-45c6-882c-2e22a21cf553)
+
+### ฟังก์ชันของระบบ (System Functionalities)
+> #### จากไดอะแกรม ระบบประกอบด้วยฟังก์ชันสำคัญดังนี้:
 
 
+### ขั้นตอนการทำงานของระบบ (System Workflow Summary)
+> <img width="2000" height="2000" alt="Workflow AchieveHub (1)" src="https://github.com/user-attachments/assets/4109f3d8-0615-42b9-8899-3defea0af6b3" />
 
-### บทวิเคราะห์ตาม Well Architected Framework ซึ่งมีความชัดเจน เจาะจง มีหลักฐานรองรับในการวิเคราะห์
 
-### ผลการทดสอบการนําไปใช้งานจริง (หากมีจะได้รับพิจารณา *Extra credit*)
+***
 
-### ภาพแสดงผลรวมในการทํางานจาก Github Repo Project
+## บทวิเคราะห์ตาม Well Architected Framework ซึ่งมีความชัดเจน เจาะจง มีหลักฐานรองรับในการวิเคราะห์
+
+
+***
+
+## ผลการทดสอบการนําไปใช้งานจริง (หากมีจะได้รับพิจารณา *Extra credit*)
+
+
+***
+
+## ภาพแสดงผลรวมในการทํางานจาก Github Repo Project
+
+
+***
 
 ### Lessons Learned: อะไรที่ได้เรียนรู้ทางเทคนิคและการทํางานเป็นทีมของแต่ละคน
 > _Kanokporn Phanpunya_ (เขียนไงไม่รู้เขียนไปก่อนสบายใจดี)
@@ -22,6 +40,10 @@
 > **(Tachnical) การทำ PDF Certificate Generation เพื่อรองรับภาษาไทย**
 > * ฝึกใช้งาน fpdf2 และจัดการฟอนต์ 
 > * เรียนรู้การจัดการไฟล์ภาพพื้นหลัง, การใส่ Unicode, และการส่งไฟล์เก็บบน S3
+> 
+> _Chonrathan Sinlapachan_ (6609650269)
+
+***
 
 ### Impact & Next Steps: ระบบนี้สามารถต่อยอดอย่างไร
 
