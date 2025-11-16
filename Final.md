@@ -2,7 +2,8 @@
 
 ## สรุป Architecture ฟังก์ชันและขั้นตอนการทํางาน ของระบบ พร้อมไดอะแกรม
 ### ภาพรวมสถาปัตยกรรมของระบบ (System Architecture Overview)
-> ![Checkpoint 1 (1)](https://github.com/user-attachments/assets/f6e7b451-8524-45c6-882c-2e22a21cf553)
+> <img width="900" height="600" alt="Workflow AchieveHub (4)" src="https://github.com/user-attachments/assets/c11f954b-0b36-4155-a30a-fc6a2c97dcba" />
+
 
 ### ฟังก์ชันของระบบ (System Functionalities)
 > #### จากไดอะแกรม ระบบประกอบด้วยฟังก์ชันสำคัญดังนี้:
