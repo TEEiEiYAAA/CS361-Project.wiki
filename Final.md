@@ -48,7 +48,7 @@ AchieveHub 2.0 เป็นระบบเว็บไซต์สำหรั�
 ***
 
 ### Lessons Learned: อะไรที่ได้เรียนรู้ทางเทคนิคและการทํางานเป็นทีมของแต่ละคน
-> _Kanokporn Phanpunya_ (เขียนไงไม่รู้เขียนไปก่อนสบายใจดี)
+> _Kanokporn Phanpunya_ (6609650152)
 > 
 > 🧩 Technical
 > * เรียนรู้การเลือกใช้ API Gateway + Lambda + DynamoDB ให้เหมาะกับงานที่เป็น Serverless
