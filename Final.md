@@ -1,7 +1,7 @@
 ## AchieveHub 2.0
 
 ### สรุป Architecture ฟังก์ชันและขั้นตอนการทํางาน ของระบบ พร้อมไดอะแกรม
-<img width="1713" height="1185" alt="Workflow AchieveHub (1)" src="https://github.com/user-attachments/assets/cdb6905a-d4a5-44d5-bbb9-3c5247bab8b4" />
+<img width="700" height="500" alt="Workflow AchieveHub (1)" src="https://github.com/user-attachments/assets/cdb6905a-d4a5-44d5-bbb9-3c5247bab8b4" />
 
 
 ### บทวิเคราะห์ตาม Well Architected Framework ซึ่งมีความชัดเจน เจาะจง มีหลักฐานรองรับในการวิเคราะห์
