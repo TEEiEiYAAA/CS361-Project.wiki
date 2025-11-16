@@ -9,6 +9,16 @@
 ### ภาพแสดงผลรวมในการทํางานจาก Github Repo Project
 
 ### Lessons Learned: อะไรที่ได้เรียนรู้ทางเทคนิคและการทํางานเป็นทีมของแต่ละคน
+> _Kanokporn Phanpunya_
+>
+> **(Technical) การจัดการไฟล์และ Library ที่ต้องใช้ Native Dependencies** 
+> * พบปัญหา Pillow / fpdf2 ใช้ไม่ได้บน Lambda เพราะต้องการ native library
+> * เรียนรู้วิธีแก้โดยการใช้ EC2 เพื่อสร้าง build environment ให้เหมือน Lambda Runtime
+> * ทำให้เข้าใจความแตกต่างระหว่าง OS development machine vs Lambda execution environment
+>
+> **(Tachnical) การทำ PDF Certificate Generation เพื่อรองรับภาษาไทย**
+> * ฝึกใช้งาน fpdf2 และจัดการฟอนต์ 
+> * เรียนรู้การจัดการไฟล์ภาพพื้นหลัง, การใส่ Unicode, และการส่งไฟล์เก็บบน S3
 
 ### Impact & Next Steps: ระบบนี้สามารถต่อยอดอย่างไร
 
