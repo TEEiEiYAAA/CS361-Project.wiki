@@ -96,6 +96,16 @@ _Chonrathan Sinlapachan_ (6609650269)
 > 🤝 Teamwork
 > * พัฒนาทักษะในการเชื่อมงานหลายส่วนของระบบเข้าด้วยกัน (UI + Lambda + DynamoDB) และสื่อสารเพื่อให้ทีมเข้าใจ logic และ field ที่ใช้ในแต่ละหน้า
 
+Teerat Srisukho (6609650442)
+> * การจัดการฐานข้อมูล NoSQL (DynamoDB)
+เข้าใจว่าการเลือก Partition Key และ Sort Key (เช่น activityId, studentId)  มีผลโดยตรงต่อประสิทธิภาพในการดึงข้อมูล ซึ่งแตกต่างจากการออกแบบฐานข้อมูลแบบ SQL
+> * การเชื่อมต่อ Frontend กับ Backend (API Integration)
+ได้เรียนรู้การเชื่อมต่อ Static Website (HTML/JS บน S3) เข้ากับ Backend (Lambda) ผ่าน API Gateway
+> * CORS (Cross-Origin Resource Sharing)
+ซึ่งในต้อง "Enable CORS"  เพื่ออนุญาตให้เว็บที่อยู่บนโดเมน S3 สามารถเรียก API ได้
+> * ได้เรียนรู้การใช้ GET Method
+> * การทำงานเป็นทีมได้รู้ว่าเวลาพูดหรือเสนออะไรควรต้องมีการจดไว้เพื่อให้ทุกคนสามารถเข้าใจได้ตรงกันมากยิ่งขึ้น
+
 ***
 
 ### Impact & Next Steps: ระบบนี้สามารถต่อยอดอย่างไร
