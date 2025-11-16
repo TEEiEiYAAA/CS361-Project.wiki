@@ -9,7 +9,7 @@
 
 
 ### ขั้นตอนการทำงานของระบบ (System Workflow Summary)
-> <img width="2000" height="2000" alt="Workflow AchieveHub (1)" src="https://github.com/user-attachments/assets/4109f3d8-0615-42b9-8899-3defea0af6b3" />
+> <img width="1000" height="1500" alt="Workflow AchieveHub (1)" src="https://github.com/user-attachments/assets/4109f3d8-0615-42b9-8899-3defea0af6b3" />
 
 
 ***
