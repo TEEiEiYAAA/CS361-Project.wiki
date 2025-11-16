@@ -9,7 +9,7 @@
 ### ภาพแสดงผลรวมในการทํางานจาก Github Repo Project
 
 ### Lessons Learned: อะไรที่ได้เรียนรู้ทางเทคนิคและการทํางานเป็นทีมของแต่ละคน
-> _Kanokporn Phanpunya_
+> _Kanokporn Phanpunya_ (เขียนไงไม่รู้เขียนไปก่อนสบายใจดี)
 >
 > **(Technical) การจัดการไฟล์และ Library ที่ต้องใช้ Native Dependencies** 
 > * พบปัญหา Pillow / fpdf2 ใช้ไม่ได้บน Lambda เพราะต้องการ native library
