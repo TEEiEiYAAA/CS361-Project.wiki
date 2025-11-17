@@ -63,8 +63,9 @@ _Thawanhathai Thiamthong_ (6609650111)
 > 🧩 Technical
 > * ได้พัฒนาการฝั่งหลังบ้านการทำงานของระบบหลักอยู่หลายส่วน และมีความลึกกว่าเดิมจากวิชาก่อนหน้า
 > * ได้เรียนรู้การออกแบบ Schema ขั้นสูง ในตาราง CompletedSkills และการออกแบบความสัมพันธ์แบบ One-to-Many เช่น Skill Group ในตาราง Skills เพื่อรองรับ Logic ที่ซับซ้อน
-> * 
-> *  
+> * ได้พัฒนา Lambda Function ที่ไม่ใช่แค่ CRUD ธรรมดา แต่ต้องทำ Data Aggregation โดยการดึงข้อมูลจาก 3 ตารางพร้อมกัน มารวมกันเพื่อสร้าง Dashboard สรุปผล
+> * แก้ปัญหา Race Condition (Script โหลดไม่ทันกัน) โดยการสลับลำดับการโหลด auth-check.js และไฟล์ JS ประจำหน้านั้นๆ
+> * เข้าใจการจัดการ State การล็อกอิน ย้ายจาก localStorage ไป sessionStorage และการส่ง Token ผ่าน Header Authorization เพื่อยืนยันตัวตน
 > 
 > 🤝 Teamwork
 > * 
