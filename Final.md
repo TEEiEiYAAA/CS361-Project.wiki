@@ -70,6 +70,7 @@
 ***
 
 ## Lessons Learned: อะไรที่ได้เรียนรู้ทางเทคนิคและการทํางานเป็นทีมของแต่ละคน
+_Thawanhathai Thiamthong_ (6609650111)
 _Kanokporn Phanpunya_ (6609650152)
 > 
 > 🧩 Technical
