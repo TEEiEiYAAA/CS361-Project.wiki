@@ -20,10 +20,8 @@
 >      * Advisor → หน้า overview สำหรับจัดการกิจกรรม
 
 ### ฟังก์ชันของระบบ (System Functionalities)
-> #### จากไดอะแกรม ระบบประกอบด้วยฟังก์ชันสำคัญดังนี้:
+> #### ระบบ AchieveHub2.0 มีทั้งหมด 2 Role มีฟังก์ชันทั้งหมด ดังนี้
 ## 🧑‍🎓 Student
-
-
 > * แนะนำกิจกรรม (Recommend) พร้อมฟังก์ชันกรองตาม Skill
 > * ดูรายละเอียดกิจกรรม
 > * ลงทะเบียนเข้าร่วมกิจกรรม
@@ -31,11 +29,9 @@
 > * ดูทักษะที่ได้รับ
 > * รับเกียรติบัตร
 > * ดูปฎิทินกิจกรรม
+> <img width="940" height="800" alt="Workflow AchieveHub" src="https://github.com/user-attachments/assets/c6aa61a5-b024-4387-829b-4dde57b43601" />
 >
 ## 🧑‍🏫 Advisor
-
-> <img width="1000" height="800" alt="Workflow AchieveHub" src="https://github.com/user-attachments/assets/530bc53e-53d7-4bf8-82f9-35e4adce17a7" />
->
 > * ดูรายการกิจกรรมทั้งหมด พร้อมฟังก์ชันกรองตาม PLO
 > * ดูรายละเอียดกิจกรรม
 > * ดูรายชื่อผู้เข้าร่วมกิจกรรม
@@ -43,6 +39,10 @@
 > * เพิ่มกิจกรรมใหม่ (Add Activity) พร้อมอัปโหลดรูปผ่าน Presigned URL → S3
 > * แก้ไขกิจกรรม (Edit Activity)
 > * ลบกิจกรรม (Delete Activity)
+>
+> <img width="1000" height="800" alt="Workflow AchieveHub" src="https://github.com/user-attachments/assets/530bc53e-53d7-4bf8-82f9-35e4adce17a7" />
+>
+
 
 
 
