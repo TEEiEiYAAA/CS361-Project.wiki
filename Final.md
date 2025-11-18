@@ -34,7 +34,7 @@
 >
 ## 🧑‍🏫 Advisor
 
-> <img width="1000" height="840" alt="Workflow AchieveHub" src="https://github.com/user-attachments/assets/530bc53e-53d7-4bf8-82f9-35e4adce17a7" />
+> <img width="1000" height="800" alt="Workflow AchieveHub" src="https://github.com/user-attachments/assets/530bc53e-53d7-4bf8-82f9-35e4adce17a7" />
 >
 > * ดูรายการกิจกรรมทั้งหมด พร้อมฟังก์ชันกรองตาม PLO
 > * ดูรายละเอียดกิจกรรม
