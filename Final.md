@@ -40,7 +40,7 @@
 > * แก้ไขกิจกรรม (Edit Activity)
 > * ลบกิจกรรม (Delete Activity)
 >
-> <img width="960" height="800" alt="Workflow AchieveHub" src="https://github.com/user-attachments/assets/530bc53e-53d7-4bf8-82f9-35e4adce17a7" />
+> <img width="940" height="800" alt="Workflow AchieveHub" src="https://github.com/user-attachments/assets/530bc53e-53d7-4bf8-82f9-35e4adce17a7" />
 >
 
 
