@@ -40,14 +40,15 @@
 > * แก้ไขกิจกรรม (Edit Activity)
 > * ลบกิจกรรม (Delete Activity)
 >
-> <img width="1000" height="800" alt="Workflow AchieveHub" src="https://github.com/user-attachments/assets/530bc53e-53d7-4bf8-82f9-35e4adce17a7" />
+> <img width="960" height="800" alt="Workflow AchieveHub" src="https://github.com/user-attachments/assets/530bc53e-53d7-4bf8-82f9-35e4adce17a7" />
 >
 
 
 
 
 ### ขั้นตอนการทำงานของระบบ (System Workflow Summary)
-> <img width="1000" height="1500" alt="Workflow AchieveHub (1)" src="https://github.com/user-attachments/assets/4109f3d8-0615-42b9-8899-3defea0af6b3" />
+> <img width="1000" height="800" alt="Workflow AchieveHub (1)" src="https://github.com/user-attachments/assets/90061f9c-b795-4705-9132-e36c74355cb9" />
+
 
 
 ***
@@ -63,7 +64,7 @@
 ***
 
 ## ภาพแสดงผลรวมในการทํางานจาก Github Repo Project
-> <img width="1000" height="900" alt="image" src="https://github.com/user-attachments/assets/606b3dcd-5d9d-449d-b906-0a4886540f31" />
+> <img width="800" height="1000" alt="image" src="https://github.com/user-attachments/assets/606b3dcd-5d9d-449d-b906-0a4886540f31" />
 
 
 
