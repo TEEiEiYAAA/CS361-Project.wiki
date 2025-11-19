@@ -60,6 +60,23 @@
 ***
 
 ## บทวิเคราะห์ตาม Well Architected Framework ซึ่งมีความชัดเจน เจาะจง มีหลักฐานรองรับในการวิเคราะห์
+1. Operational excellence
+-  ใช้ Lambda เข้ามาลดภาระ DevOps และใช้ API Gateway ในการจัดการ request อัตโนมัติ
+
+2. Reliability
+-  ระบบมีความน่าเชื่อถือสูง (Reliable) เนื่องจากใช้สถาปัตยกรรมแบบ Serverless ทั้งหมด โดยอาศัยบริการที่เป็น Managed Services ของ AWS บริการเหล่านี้ถูกออกแบบมาให้มีความทนทาน และมี High Availability ที่สูง
+
+3. Security
+- ระบบมีความปลอดภัยมากขึ้น เนื่องจากสามารถ login โดยใช้รหัสเดียวกับ server ของธรรมศาสตร์ และ มีการใช้ IAM เข้ามาควบคุมการเข้าถึงใน Lambda
+
+4. Cost optimization
+-  ระบบใช้โมเดล Pay-as-you-go (จ่ายเท่าทีใช้) อย่างเต็มรูปแบบ ระบบมีการใช้ Amazon S3 และ DynamoDB ซึ่งถือหนึงในบริการเป็น serverless ที่จะช่วยให้ประหยัดค่าใช้จ่ายในด้าน storage 
+
+5. Performance efficiency
+-  ใช้ S3 เก็บไฟล์ได้เร็วและขยายได้ ระบบถูกออกแบบมาให้มีประสิทธิภาพสูงและสเกลอัตโนมัติโดยใช้ Lambda และ API Gateway ฐานข้อมูล DynamoDB ถูกตั้งค่าให้ใช้ Capacity แบบ "On-demand" เพื่อรองรับการอ่าน/เขียนที่ไม่แน่นอน
+
+6. Sustainability
+-  ความยั่งยืนของระบบนี้มาจากการเป็น Serverless โดยตรง การใช้ Lambda ช่วยลดการใช้พลังงานมหาศาล เพราะระบบจะใช้พลังงาน (Compute) ก็ต่อเมือมีคนเรียก API เท่านัน
 
 
 ***
@@ -131,7 +148,9 @@ _Chonrathan Sinlapachan_ (6609650269)
 > 🤝 Teamwork
 > * พัฒนาทักษะในการเชื่อมงานหลายส่วนของระบบเข้าด้วยกัน (UI + Lambda + DynamoDB) และสื่อสารเพื่อให้ทีมเข้าใจ logic และ field ที่ใช้ในแต่ละหน้า
 
-Teerat Srisukho (6609650442)
+_Teerat Srisukho_ (6609650442)
+>
+> 🧩 Technical
 > * การจัดการฐานข้อมูล NoSQL (DynamoDB)
 เข้าใจว่าการเลือก Partition Key และ Sort Key (เช่น activityId, studentId)  มีผลโดยตรงต่อประสิทธิภาพในการดึงข้อมูล ซึ่งแตกต่างจากการออกแบบฐานข้อมูลแบบ SQL
 > * การเชื่อมต่อ Frontend กับ Backend (API Integration)
@@ -139,6 +158,8 @@ Teerat Srisukho (6609650442)
 > * CORS (Cross-Origin Resource Sharing)
 ซึ่งในต้อง "Enable CORS"  เพื่ออนุญาตให้เว็บที่อยู่บนโดเมน S3 สามารถเรียก API ได้
 > * ได้เรียนรู้การใช้ GET Method
+> 
+> 🤝 Teamwork
 > * การทำงานเป็นทีมได้รู้ว่าเวลาพูดหรือเสนออะไรควรต้องมีการจดไว้เพื่อให้ทุกคนสามารถเข้าใจได้ตรงกันมากยิ่งขึ้น
 
 _Parin Jiramahapokee_ (6609650475)
