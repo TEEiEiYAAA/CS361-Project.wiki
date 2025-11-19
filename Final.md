@@ -30,8 +30,18 @@
 > * ทำแบบประเมินกิจกรรม
 > * ทำแบบทดสอบกิจกรรม
 > * ดูทักษะที่ได้รับ
-> * รับเกียรติบัตร
+> * **รับเกียรติบัตร :** 
+>      * เมื่อนักศึกษากดปุ่ม “รับเกียรติบัตร” ซึ่งเชื่อมกับ API Gateway (GET – /activities/{activityId}/certificate) 
+>      * ระบบจะส่งคำร้องไปยัง Lambda ฟังก์ชัน issueCertificate เพื่อทำการสร้างเกียรติบัตร 
+>      * Lambda จะดึงข้อมูลจาก DynamoDB ได้แก่ 'Activities', 'Students', และ'ActivityParticipations' มาใช้ในการสร้างเกียรติบัตรเป็นไฟล์ .pdf 
+>      * นำไฟล์'เกียรติบัตร.pdf' ไปเก็บไว้ใน S3 'store-of-certificate' พร้อมกับนำข้อมูลการสร้างเกียรติบัตร (เช่น วันเวลาที่ทำการสร้างเกียรติบัตร) ไปเก็บไว้ใน DynamoDB 'Certidficate' เพื่อเก็บประวัติ, ป้องกันการออกซ้ำ, ให้ดาวน์โหลดซ้ำได้ และใช้ตรวจสอบย้อนหลัง
+>
+>           <img width="500" height="260" alt="Workflow AchieveHub (3)" src="https://github.com/user-attachments/assets/d888c35e-52c0-4e80-8fdf-ba7729fce617" />
+
+>
 > * ดูปฎิทินกิจกรรม
+>
+> ### ภาพรวมขั้นตอนการทำงานของนักศึกษา
 > <img width="940" height="800" alt="Workflow AchieveHub" src="https://github.com/user-attachments/assets/c6aa61a5-b024-4387-829b-4dde57b43601" />
 >
 ## 🧑‍🏫 Advisor
@@ -71,7 +81,7 @@
 
 
 
-***
+> ***
 
 ## Lessons Learned: อะไรที่ได้เรียนรู้ทางเทคนิคและการทํางานเป็นทีมของแต่ละคน
 _Thawanhathai Thiamthong_ (6609650111)
