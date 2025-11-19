@@ -37,12 +37,13 @@
 >      * นำไฟล์'เกียรติบัตร.pdf' ไปเก็บไว้ใน S3 'store-of-certificate' พร้อมกับนำข้อมูลการสร้างเกียรติบัตร (เช่น วันเวลาที่ทำการสร้างเกียรติบัตร) ไปเก็บไว้ใน DynamoDB 'Certidficate' เพื่อเก็บประวัติ, ป้องกันการออกซ้ำ, ให้ดาวน์โหลดซ้ำได้ และใช้ตรวจสอบย้อนหลัง
 >
 >           <img width="500" height="260" alt="Workflow AchieveHub (3)" src="https://github.com/user-attachments/assets/d888c35e-52c0-4e80-8fdf-ba7729fce617" />
-
+>
 >
 > * ดูปฎิทินกิจกรรม
 >
 > ### ภาพรวมขั้นตอนการทำงานของนักศึกษา
-> <img width="940" height="800" alt="Workflow AchieveHub" src="https://github.com/user-attachments/assets/c6aa61a5-b024-4387-829b-4dde57b43601" />
+> <img width="940" height="800" alt="Workflow AchieveHub (1)" src="https://github.com/user-attachments/assets/0606c41f-183c-4ad4-8ced-c6adac482124" />
+
 >
 ## 🧑‍🏫 Advisor
 > * ดูรายการกิจกรรมทั้งหมด พร้อมฟังก์ชันกรองตาม PLO
@@ -60,7 +61,7 @@
 
 
 ### ภาพรวมขั้นตอนการทำงานของระบบทั้งหมด (System Workflow Summary)
-> <img width="600" height="960" alt="Workflow AchieveHub (1)" src="https://github.com/user-attachments/assets/26f0e6f8-2ddf-426b-9368-2b2c8c9b239a" />
+> <img width="600" height="960" alt="Workflow AchieveHub" src="https://github.com/user-attachments/assets/60d973d8-821c-4771-bb40-c53fb8a16b06" />
 
 
 
