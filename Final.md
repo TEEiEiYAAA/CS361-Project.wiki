@@ -3,7 +3,7 @@
 ## สรุป Architecture ฟังก์ชันและขั้นตอนการทํางาน ของระบบ พร้อมไดอะแกรม
 > AchieveHub 2.0 เป็นระบบเว็บไซต์สำหรับนักศึกษาและอาจารย์ในสาขาวิทยาการคอมพิวเตอร์ ใช้ในการจัดการกิจกรรม (Activities Management) และติดตามการเข้าร่วมกิจกรรมของนักศึกษาโดยรวม ระบบถูกพัฒนาในรูปแบบ Serverless Architecture บน AWS เพื่อรองรับผู้ใช้จำนวนมาก ดูแลง่าย และสามารถขยายระบบในอนาคตได้
 ### ภาพรวมสถาปัตยกรรมของระบบ (System Architecture Overview)
-> <img width="900" height="600" alt="Workflow AchieveHub (4)" src="https://github.com/user-attachments/assets/c11f954b-0b36-4155-a30a-fc6a2c97dcba" />
+> ![finalArchitec361](https://github.com/user-attachments/assets/3e3361a7-ea29-405c-9737-24ad1329b1e5)
 >
 
 > ผู้ใช้ (User) เข้าถึงหน้าเว็บที่โฮสต์อยู่บน S3 Static Web จากนั้นหน้าเว็บจะเรียกใช้งาน API Gateway เพื่อส่งคำขอเข้าสู่ระบบ หลังจากนั้น API Gateway จะส่งคำขอไปยัง AWS Lambda เพื่อประมวลผลตามฟังก์ชันที่กำหนด
@@ -35,7 +35,7 @@
 >
 > ### ภาพรวมขั้นตอนการทำงานของนักศึกษา
 > 
-![finalArchitec361](https://github.com/user-attachments/assets/9d10e581-c7a9-4f98-bc0b-59fb461b5ecc)
+<img width="940" height="800" alt="Workflow AchieveHub (1)" src="https://github.com/user-attachments/assets/0606c41f-183c-4ad4-8ced-c6adac482124" />
 
 
 >
