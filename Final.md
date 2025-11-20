@@ -34,8 +34,9 @@
 > * ดูปฎิทินกิจกรรม
 >
 > ### ภาพรวมขั้นตอนการทำงานของนักศึกษา
-> 
-<img width="940" height="800" alt="Workflow AchieveHub (1)" src="https://github.com/user-attachments/assets/0606c41f-183c-4ad4-8ced-c6adac482124" />
+> <img width="940" height="800" alt="Workflow AchieveHub" src="https://github.com/user-attachments/assets/4eeb5328-868b-4c98-80eb-e26010661122" />
+
+
 
 
 >
