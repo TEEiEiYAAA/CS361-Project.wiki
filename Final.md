@@ -96,7 +96,7 @@
 ***
 
 ## ภาพแสดงผลรวมในการทํางานจาก Github Repo Project
-> <img width="800" height="1000" alt="image" src="https://github.com/user-attachments/assets/0ad9c21c-269d-47f2-9441-a107551ff27c" />
+> <img width="800" height="900" alt="image" src="https://github.com/user-attachments/assets/15789bfd-4b37-402a-b11d-59dd9b176ae4" />
 
 
 
